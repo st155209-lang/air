@@ -1,0 +1,6 @@
+[server]
+enableStaticServing = true
+maxMessageSize = 50
+
+[theme]
+base = "dark"
